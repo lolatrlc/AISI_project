@@ -29,6 +29,16 @@ public class AuthController {
     @Autowired
     private AuthenticationManager authenticationManager;
 
+    static class AuthResponse {
+        public String accessToken;
+        public String refreshToken;
+
+        public AuthResponse(String accessToken, String refreshToken) {
+            this.accessToken = accessToken;
+            this.refreshToken = refreshToken;
+        }
+    }
+
     @PostMapping("/signUp")
     public ResponseEntity<String> signUp(@RequestBody User user) {
         user.setPassword(passwordEncoder.encode(user.getPassword()));
@@ -37,9 +47,30 @@ public class AuthController {
     }
 
     @PostMapping("/login")
-    public ResponseEntity<String> login(@RequestBody User user) {
+    public ResponseEntity<AuthResponse> login(@RequestBody User user) {
         authenticationManager.authenticate(new UsernamePasswordAuthenticationToken(user.getEmail(), user.getPassword()));
-        String token = jwtUtility.generateToken(user.getEmail());
-        return ResponseEntity.ok(token);
+        String accessToken = jwtUtility.generateToken(user.getEmail());
+        String refreshToken = jwtUtility.generateRefreshToken(user.getEmail());
+        return ResponseEntity.ok(new AuthResponse(accessToken, refreshToken));
+    }
+
+    @PostMapping("/refresh")
+    public ResponseEntity<?> refresh(@RequestBody String refreshToken) {
+        try {
+            // verify it's a refresh token
+            String username = jwtUtility.extractUsername(refreshToken);
+            String tokenType = jwtUtility.extractClaim(refreshToken, "type");
+
+            if (!"refresh".equals(tokenType)) {
+                return ResponseEntity.badRequest().body("Invalid token type");
+            }
+
+            //new access token
+            String newAccessToken = jwtUtility.generateToken(username);
+            return ResponseEntity.ok(new AuthResponse(newAccessToken, refreshToken));
+
+        } catch (Exception e) {
+            return ResponseEntity.status(401).body("Invalid or expired refresh token");
+        }
     }
 }

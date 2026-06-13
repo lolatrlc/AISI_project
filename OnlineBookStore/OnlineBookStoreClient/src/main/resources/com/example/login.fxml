@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+
+<!-- VBox = vertical container -->
+<!-- fx:controller points to the javaclass that handles this screen -->
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.controller.LoginController"
+      spacing="15"
+      style="-fx-padding: 40; -fx-alignment: center; -fx-background-color: #f5f5f5;">
+
+    <!-- title-->
+    <Label text="Online Book Store"
+           style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+    <!-- email : fx:id allows the controller to get the component -->
+    <TextField fx:id="emailField"
+               promptText="Email"
+               maxWidth="300"/>
+
+    <!-- we don"t see the password -->
+    <PasswordField fx:id="passwordField"
+                   promptText="Password"
+                   maxWidth="300"/>
+
+    <!-- Label to show errors -->
+    <Label fx:id="errorLabel"
+           style="-fx-text-fill: red;"
+           text=""/>
+
+    <!-- onAction ==> calls handleLogin() of the controller when there is a click -->
+    <Button text="Login"
+            onAction="#handleLogin"
+            maxWidth="300"
+            style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-size: 14px;"/>
+
+    <Button text="Sign Up"
+            onAction="#handleSignUp"
+            maxWidth="300"
+            style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-size: 14px;"/>
+
+</VBox>

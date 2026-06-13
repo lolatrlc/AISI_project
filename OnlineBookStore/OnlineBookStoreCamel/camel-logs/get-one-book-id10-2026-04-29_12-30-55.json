@@ -1,0 +1,16 @@
+{
+  "capturedAt" : "2026-04-29T12:30:55.604003",
+  "routeId" : "get-one-book",
+  "httpMethod" : "GET",
+  "endpoint" : "http://localhost:8087/books/10",
+  "httpStatus" : 200,
+  "response" : {
+    "id" : 10,
+    "bookTitle" : "Elantris",
+    "authorName" : "Brandon Sanderson",
+    "category" : "Fantasy",
+    "price" : 10.99,
+    "rating" : 4.2,
+    "publishDate" : "2005-04-21"
+  }
+}

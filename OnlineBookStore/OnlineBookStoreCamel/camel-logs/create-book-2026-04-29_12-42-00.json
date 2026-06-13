@@ -1,0 +1,16 @@
+{
+  "capturedAt" : "2026-04-29T12:42:00.835371",
+  "routeId" : "create-book",
+  "httpMethod" : "POST",
+  "endpoint" : "http://localhost:8087/books",
+  "httpStatus" : 200,
+  "response" : {
+    "id" : 14,
+    "bookTitle" : "Phobos - 2",
+    "authorName" : "Victor Dixen",
+    "category" : "Science Fiction",
+    "price" : 9.99,
+    "rating" : 4.0,
+    "publishDate" : "2015-11-16"
+  }
+}
