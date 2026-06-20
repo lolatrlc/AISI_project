@@ -1,0 +1,16 @@
+{
+  "capturedAt" : "2026-06-18T11:37:57.452803",
+  "routeId" : "update-book",
+  "httpMethod" : "PUT",
+  "endpoint" : "http://localhost:8088/books/60",
+  "httpStatus" : 200,
+  "response" : {
+    "id" : 60,
+    "bookTitle" : "Phobos - 4 - test update",
+    "authorName" : "Victor Dixen",
+    "category" : "Science Fiction",
+    "price" : 9.99,
+    "rating" : 4.0,
+    "publishDate" : "2015-07-27"
+  }
+}

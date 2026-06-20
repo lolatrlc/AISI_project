@@ -1,0 +1,8 @@
+{
+  "capturedAt" : "2026-06-20T15:02:11.7511488",
+  "routeId" : "delete-book",
+  "httpMethod" : "DELETE",
+  "endpoint" : "http://localhost:8088/books/68",
+  "httpStatus" : 204,
+  "response" : null
+}

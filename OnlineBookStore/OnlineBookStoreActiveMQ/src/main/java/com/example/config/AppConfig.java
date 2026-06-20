@@ -8,7 +8,7 @@ public class AppConfig {
 
     public static final String TIMESTAMP_FORMAT = "yyyy-MM-dd_HH-mm-ss";
 
-    public static final String JWT_TOKEN = "Bearer ";
+    public static final String JWT_TOKEN = "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0QG1haWwuY29tIiwiaWF0IjoxNzgxNzc1MzkwLCJleHAiOjE3ODIzODAxOTB9.ljqYfheP1H5B8lXWas1IiYIbO3RNvREBRaJ5U6hKUjw";
 
     // queues names
     public static final String QUEUE_GET_ALL = "books.get-all";

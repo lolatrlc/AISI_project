@@ -1,0 +1,16 @@
+{
+  "capturedAt" : "2026-06-20T14:51:40.1041674",
+  "routeId" : "create-book",
+  "httpMethod" : "POST",
+  "endpoint" : "http://localhost:8088/books",
+  "httpStatus" : 200,
+  "response" : {
+    "id" : 67,
+    "bookTitle" : "Camunda create",
+    "authorName" : "camunda",
+    "category" : "test",
+    "price" : 9.99,
+    "rating" : 4.0,
+    "publishDate" : "2015-07-27"
+  }
+}

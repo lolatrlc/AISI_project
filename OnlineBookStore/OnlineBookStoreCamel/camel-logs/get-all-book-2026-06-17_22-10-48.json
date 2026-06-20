@@ -1,0 +1,112 @@
+{
+  "capturedAt" : "2026-06-17T22:10:48.9240041",
+  "routeId" : "get-all-book",
+  "httpMethod" : "GET",
+  "endpoint" : "http://localhost:8088/books",
+  "httpStatus" : 200,
+  "response" : [ {
+    "id" : 51,
+    "bookTitle" : "Phobos",
+    "authorName" : "Victor Dixen",
+    "category" : "Science Fiction",
+    "price" : 9.99,
+    "rating" : 4.0,
+    "publishDate" : "2015-06-11"
+  }, {
+    "id" : 52,
+    "bookTitle" : "Elantris",
+    "authorName" : "Brandon Sanderson",
+    "category" : "Fantasy",
+    "price" : 10.99,
+    "rating" : 4.2,
+    "publishDate" : "2005-04-21"
+  }, {
+    "id" : 53,
+    "bookTitle" : "1984",
+    "authorName" : "George Orwell",
+    "category" : "Dystopia",
+    "price" : 8.99,
+    "rating" : 4.7,
+    "publishDate" : "1949-06-08"
+  }, {
+    "id" : 54,
+    "bookTitle" : "Nevernight",
+    "authorName" : "Jay Kristoff",
+    "category" : "Fantasy",
+    "price" : 11.99,
+    "rating" : 4.2,
+    "publishDate" : "2016-08-09"
+  }, {
+    "id" : 55,
+    "bookTitle" : "Six of Crows",
+    "authorName" : "Leigh Bardugo",
+    "category" : "Fantasy",
+    "price" : 10.99,
+    "rating" : 4.5,
+    "publishDate" : "2015-09-29"
+  }, {
+    "id" : 56,
+    "bookTitle" : "Phobos - 3",
+    "authorName" : "Victor Dixen",
+    "category" : "Science Fiction",
+    "price" : 9.99,
+    "rating" : 4.0,
+    "publishDate" : "2015-05-27"
+  }, {
+    "id" : 57,
+    "bookTitle" : "Phobos - 2",
+    "authorName" : "Victor Dixen",
+    "category" : "Science Fiction",
+    "price" : 9.99,
+    "rating" : 4.0,
+    "publishDate" : "2015-05-22"
+  }, {
+    "id" : 58,
+    "bookTitle" : "Test",
+    "authorName" : "Test",
+    "category" : "Test",
+    "price" : 10.0,
+    "rating" : 4.0,
+    "publishDate" : "2026-01-01"
+  }, {
+    "id" : 59,
+    "bookTitle" : "Test Camunda",
+    "authorName" : "Test",
+    "category" : "Test",
+    "price" : 10.0,
+    "rating" : 4.0,
+    "publishDate" : "2026-01-01"
+  }, {
+    "id" : 60,
+    "bookTitle" : "Test update",
+    "authorName" : "Updated",
+    "category" : "test",
+    "price" : 8.99,
+    "rating" : 4.0,
+    "publishDate" : "2025-05-05"
+  }, {
+    "id" : 61,
+    "bookTitle" : "Nevernight - 2",
+    "authorName" : "Jay Kristoff",
+    "category" : "Fantasy",
+    "price" : 11.99,
+    "rating" : 4.2,
+    "publishDate" : "2016-08-27"
+  }, {
+    "id" : 62,
+    "bookTitle" : "test stp marche",
+    "authorName" : "Victor Dixen",
+    "category" : "Science Fiction",
+    "price" : 9.99,
+    "rating" : 4.0,
+    "publishDate" : "2015-11-16"
+  }, {
+    "id" : 63,
+    "bookTitle" : "Phobos - 4",
+    "authorName" : "Victor Dixen",
+    "category" : "Science Fiction",
+    "price" : 9.99,
+    "rating" : 4.0,
+    "publishDate" : "2015-07-27"
+  } ]
+}

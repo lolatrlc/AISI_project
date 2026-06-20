@@ -1,0 +1,88 @@
+{
+  "capturedAt" : "2026-06-20T14:42:57.6781759",
+  "routeId" : "get-all-book",
+  "httpMethod" : "GET",
+  "endpoint" : "http://localhost:8088/books",
+  "httpStatus" : 200,
+  "response" : [ {
+    "id" : 51,
+    "bookTitle" : "Phobos",
+    "authorName" : "Victor Dixen",
+    "category" : "Science Fiction",
+    "price" : 9.99,
+    "rating" : 4.0,
+    "publishDate" : "2015-06-11"
+  }, {
+    "id" : 52,
+    "bookTitle" : "Elantris",
+    "authorName" : "Brandon Sanderson",
+    "category" : "Fantasy",
+    "price" : 10.99,
+    "rating" : 4.2,
+    "publishDate" : "2005-04-21"
+  }, {
+    "id" : 53,
+    "bookTitle" : "1984",
+    "authorName" : "George Orwell",
+    "category" : "Dystopia",
+    "price" : 8.99,
+    "rating" : 4.7,
+    "publishDate" : "1949-06-08"
+  }, {
+    "id" : 54,
+    "bookTitle" : "Nevernight",
+    "authorName" : "Jay Kristoff",
+    "category" : "Fantasy",
+    "price" : 11.99,
+    "rating" : 4.2,
+    "publishDate" : "2016-08-09"
+  }, {
+    "id" : 55,
+    "bookTitle" : "Six of Crows",
+    "authorName" : "Leigh Bardugo",
+    "category" : "Fantasy",
+    "price" : 10.99,
+    "rating" : 4.5,
+    "publishDate" : "2015-09-29"
+  }, {
+    "id" : 56,
+    "bookTitle" : "Phobos - 3",
+    "authorName" : "Victor Dixen",
+    "category" : "Science Fiction",
+    "price" : 9.99,
+    "rating" : 4.0,
+    "publishDate" : "2015-05-27"
+  }, {
+    "id" : 57,
+    "bookTitle" : "Phobos - 2",
+    "authorName" : "Victor Dixen",
+    "category" : "Science Fiction",
+    "price" : 9.99,
+    "rating" : 4.0,
+    "publishDate" : "2015-05-22"
+  }, {
+    "id" : 58,
+    "bookTitle" : "Test",
+    "authorName" : "Test",
+    "category" : "Test",
+    "price" : 10.0,
+    "rating" : 4.0,
+    "publishDate" : "2026-01-01"
+  }, {
+    "id" : 59,
+    "bookTitle" : "Test Camunda",
+    "authorName" : "Test",
+    "category" : "Test",
+    "price" : 10.0,
+    "rating" : 4.0,
+    "publishDate" : "2026-01-01"
+  }, {
+    "id" : 64,
+    "bookTitle" : "Test update activeMQ",
+    "authorName" : "Author updated",
+    "category" : "Test",
+    "price" : 9.99,
+    "rating" : 4.0,
+    "publishDate" : "2024-01-01"
+  } ]
+}

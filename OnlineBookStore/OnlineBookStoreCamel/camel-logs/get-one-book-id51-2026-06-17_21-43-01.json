@@ -1,0 +1,16 @@
+{
+  "capturedAt" : "2026-06-17T21:43:01.6324852",
+  "routeId" : "get-one-book",
+  "httpMethod" : "GET",
+  "endpoint" : "http://localhost:8088/books/51",
+  "httpStatus" : 200,
+  "response" : {
+    "id" : 51,
+    "bookTitle" : "Phobos",
+    "authorName" : "Victor Dixen",
+    "category" : "Science Fiction",
+    "price" : 9.99,
+    "rating" : 4.0,
+    "publishDate" : "2015-06-11"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "capturedAt" : "2026-06-17T22:07:52.0998547",
+  "routeId" : "create-book",
+  "httpMethod" : "POST",
+  "endpoint" : "http://localhost:8088/books",
+  "httpStatus" : 200,
+  "response" : {
+    "id" : 63,
+    "bookTitle" : "Phobos - 4",
+    "authorName" : "Victor Dixen",
+    "category" : "Science Fiction",
+    "price" : 9.99,
+    "rating" : 4.0,
+    "publishDate" : "2015-07-27"
+  }
+}

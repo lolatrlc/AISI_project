@@ -1,0 +1,16 @@
+{
+  "capturedAt" : "2026-06-20T15:02:03.4900236",
+  "routeId" : "update-book",
+  "httpMethod" : "PUT",
+  "endpoint" : "http://localhost:8088/books/68",
+  "httpStatus" : 200,
+  "response" : {
+    "id" : 68,
+    "bookTitle" : "camunda - test update",
+    "authorName" : "camunda",
+    "category" : "test",
+    "price" : 9.99,
+    "rating" : 4.0,
+    "publishDate" : "2015-07-27"
+  }
+}
